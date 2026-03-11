@@ -1,0 +1,35 @@
+/* src/assets/element-size.css */
+
+/* 下拉菜单整体大小 */
+.el-dropdown {
+  font-size: 20px;
+  position: relative;
+  top: 12px;  /* 向下移动20px */
+  color:aqua
+}
+
+
+/* 下拉菜单选项 */
+.el-dropdown-menu__item {
+  font-size: 15px !important;
+  padding: 10px 20px !important;
+  line-height: 1.5 !important;
+}
+
+/* 下拉菜单图标 */
+.el-icon-arrow-down {
+  font-size: 14px !important;
+  margin-left: 5px;
+}
+
+/* 如果你想要更紧凑的布局 */
+.compact-dropdown .el-dropdown-menu__item {
+  padding: 8px 16px !important;
+  font-size: 14px !important;
+}
+
+/* 如果你想要更大的菜单 */
+.large-dropdown .el-dropdown-menu__item {
+  padding: 14px 28px !important;
+  font-size: 18px !important;
+}
